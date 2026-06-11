@@ -1,0 +1,8 @@
+.ng-submitted.ng-invalid{
+    input{
+        border-color: red;
+    }
+}
+.ng-touched.ng-invalid{
+    border-color: red;
+}
